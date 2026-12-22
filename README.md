@@ -103,8 +103,6 @@ I'm always open to new opportunities, meaningful collaborations and conversation
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=zeynepsilao&color=9370DB&style=for-the-badge&label=PROFILE+VIEWS)
-
 </div>
 
 ---
