@@ -93,15 +93,21 @@ I enjoy combining cybersecurity, software development and analytical thinking to
 
 ## 💌 Let's Connect
 
-I'm always open to learning, collaborating on meaningful projects and connecting with people who share similar interests.
+I'm always open to new opportunities, meaningful collaborations and conversations about technology, cybersecurity and innovation.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-zeynepsilao-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zeynepsilao)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zeynep_Sıla_Orsa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeynep-sila-orsa/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-zeynepsilao-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zeynepsilao)
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=zeynepsilao&color=9370DB&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
-<br>
+---
 
 <div align="center">
 
